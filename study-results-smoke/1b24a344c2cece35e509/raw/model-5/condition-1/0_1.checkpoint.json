@@ -1,0 +1,129 @@
+{
+  "checkpoint_schema": 1,
+  "payload": {
+    "measurement": {
+      "attempts": 1,
+      "gpu": {
+        "global_peak_mib": 839.0,
+        "gpu_index": 0,
+        "samples": 1,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "gpu_sample_log": "0, 839, 8188, 98\n",
+      "worker_lifetime_peak_rss_kib": 846696,
+      "worker_request_wall_seconds": 0.221591379
+    },
+    "result": {
+      "ablated": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.087209015,
+        "mean_nll": 3.201729561823189,
+        "nll_per_token": [
+          3.201729561823189
+        ],
+        "perplexity": 24.574997439038373,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 309.60102003216065,
+        "zero_audit": {
+          "changed_bytes": 0,
+          "selected_bytes": 0,
+          "tensors": 0
+        }
+      },
+      "baseline": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.081538225,
+        "mean_nll": 1.073143582604306,
+        "nll_per_token": [
+          1.073143582604306
+        ],
+        "perplexity": 2.9245586564172092,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 331.13303606989234,
+        "zero_audit": {
+          "changed_bytes": 0,
+          "selected_bytes": 0,
+          "tensors": 0
+        }
+      },
+      "config": {
+        "component": "kv",
+        "context_size": 2048,
+        "continuation": " positive",
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers": 99,
+        "head": -1,
+        "intervention": "delete",
+        "layer": -1,
+        "model": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/qwen3-0.6b-q4_k_m.gguf",
+        "policy": "random",
+        "prefill_batch": 1,
+        "prompt": "Classify the sentiment of the sentence as positive or negative.\nSentence: it 's a charming and often affecting journey . \nAnswer:",
+        "protected_prefix": 1,
+        "seed": 43,
+        "threads": 4
+      },
+      "continuation_token_ids": [
+        6785
+      ],
+      "delta_mean_nll": 2.128585979218883,
+      "effective": {
+        "component": "kv",
+        "context_size": 2048,
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers_requested": 99,
+        "head": -1,
+        "intervention": "delete",
+        "layer": -1,
+        "policy": "random",
+        "prefill_batch": 1,
+        "protected_prefix": 1,
+        "seed": 43,
+        "threads": 4
+      },
+      "eligible_positions": 24,
+      "prompt_token_ids": [
+        1957,
+        1437,
+        279,
+        25975,
+        315,
+        279,
+        11652,
+        438,
+        6785,
+        476,
+        8225,
+        624,
+        84564,
+        25,
+        432,
+        364,
+        82,
+        264,
+        34409,
+        323,
+        3545,
+        27887,
+        11618,
+        659,
+        715,
+        16141,
+        25
+      ],
+      "schema_version": 2,
+      "selected_positions": [
+        3,
+        13,
+        15,
+        17,
+        22,
+        23
+      ]
+    }
+  },
+  "sha256": "35173e82d10a562cd2089bba27dacbce2c7e436550f046d27cb3aaa1fdba44c8"
+}

@@ -1,0 +1,11 @@
+# One command runs both datasets sequentially, restarting reuses valid checkpoints.
+[campaign]
+study_runner = "../build-cuda/bin/kv-study"
+
+[[studies]]
+name = "WikiText-2 raw test"
+config = "experiment-4070.toml"
+
+[[studies]]
+name = "SST-2 development"
+config = "experiment-4070-sst2.toml"

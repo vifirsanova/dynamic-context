@@ -1,0 +1,153 @@
+# Validated URLs/SHA-256 from publisher/host metadata, checked 2026-12-18.
+# Sequential execution; 8 GB VRAM. Full datasets, context=2048; run time can be long.
+# Study targets CUDA; CPU zero-path integration passed on Qwen3-0.6B only.
+# CUDA/GPU behavior, Qwen3-4B runtime, and the full campaign remain unvalidated.
+# Seven pinned Q4_K_M checkpoints across Qwen2.5, Llama 3.2 and Qwen3; see MODEL_MATRIX.md.
+[experiment]
+runner = "../build-cuda/bin/kv-ablation"
+output_dir = "../study-results-smoke"
+context_size = 2048
+prefill_batch = 1 # conservative reference; larger batches require validation
+threads = 4
+gpu_layers = 99
+flash_attention = "auto"
+worker_timeout_seconds = 0  # 0 = unlimited
+worker_retries = 1
+monitor_gpu = true
+monitor_gpu_index = 0 # physical NVIDIA GPU index; check CUDA_VISIBLE_DEVICES separately
+baseline_tolerance = 0.0001
+bootstrap_samples = 2000
+permutation_samples = 5000
+bootstrap_seed = 2026
+
+[dataset]
+task = "perplexity"
+format = "wikitext2-raw-test-zip"
+path = "../data/wikitext-2-raw-v1.zip"
+url = "https://huggingface.co/datasets/ggml-org/ci/resolve/927b3642933080f1b0e811e2f916e14c292992f9/wikitext-2-raw-v1.zip"
+sha256 = "ef7edb566e3e2b2d31b29c1fdb0c89a4cc683597484c3dc2517919c615435a11"
+max_examples = 1 # smoke only
+
+# Model list: 7 revision-pinned Q4_K_M GGUFs across three families and multiple publishers.
+# Qwen3-0.6B is not an Instruct checkpoint; see MODEL_MATRIX.md for exact files and quantizer caveats.
+# Each URL is revision-pinned; kv-study verifies the full file SHA-256 before inference.
+# Frozen baseline preserved exactly: the original official Qwen2.5 GGUFs, file names, revisions and SHA-256.
+[[models]]
+name = "qwen2.5-0.5b-instruct-q4_k_m"
+path = "../models/qwen2.5-0.5b-instruct-q4_k_m.gguf"
+url = "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf"
+sha256 = "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+
+[[models]]
+name = "qwen2.5-1.5b-instruct-q4_k_m"
+path = "../models/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+url = "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+sha256 = "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+
+# Qwen/Qwen2.5-3B-Instruct has the Qwen Research License (non-commercial only); see MODEL_MATRIX.md.
+[[models]]
+name = "qwen2.5-3b-instruct-q4_k_m"
+path = "../models/qwen2.5-3b-instruct-q4_k_m.gguf"
+url = "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf"
+sha256 = "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+
+# Added cross-family control, Meta Llama 3.2 Community License (not Apache-2.0).
+[[models]]
+name = "llama-3.2-1b-instruct-q4_k_m"
+path = "../models/Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+url = "https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/resolve/9971ce1bbba2f8b55de026a783323a808b3eeedb/Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+sha256 = "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83"
+
+[[models]]
+name = "llama-3.2-3b-instruct-q4_k_m"
+path = "../models/Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+url = "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/c1f82a567baf4622ef1be9094a208511846e60df/Llama-3.2-3B-Instruct-Q4_K_M.gguf"
+sha256 = "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
+
+# Added current dense Qwen3 family. The standard qwen3 KV-zero path passed CPU smoke/integration on 0.6B only;
+# Qwen/Qwen3 models use Apache-2.0. These are Unsloth Q4_K_M conversions, distinct from the Qwen2.5 files.
+[[models]]
+name = "qwen3-0.6b-q4_k_m"
+path = "../models/qwen3-0.6b-q4_k_m.gguf"
+url = "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/resolve/f2d6f9ca53a254cc379437c49e4b2eb447f779df/Qwen3-0.6B-Q4_K_M.gguf"
+sha256 = "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a"
+
+[[models]]
+name = "qwen3-4b-instruct-2507-q4_k_m"
+path = "../models/qwen3-4b-instruct-2507-q4_k_m.gguf"
+url = "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/18727206c51467496bfba014368bd0a30e97f411/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+sha256 = "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+
+# All active weights are Q4_K_M; the quantizers/calibration provenance are not identical across publishers.
+# Qwen3.5-0.8B (2026) is newer but uses hybrid recurrent + attention state and remains intentionally excluded.
+# This runner's selective intervention covers ordinary llama/qwen2/dense-qwen3 K/V caches, not recurrent state.
+# Prospective file (do not activate without a new intervention definition and tests):
+# https://huggingface.co/unsloth/Qwen3.5-0.8B-GGUF/resolve/6ab461498e2023f6e3c1baea90a8f0fe38ab64d0/Qwen3.5-0.8B-Q4_K_M.gguf
+# SHA-256: bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517
+
+# Fraction is of eligible positions (not full cache). Baseline is paired automatically.
+[[conditions]]
+name = "random-delete-25-seed42"
+intervention = "delete"
+policy = "random"
+fraction = 0.25
+protected_prefix = 1
+seed = 42
+
+[[conditions]]
+name = "random-delete-25-seed43"
+intervention = "delete"
+policy = "random"
+fraction = 0.25
+protected_prefix = 1
+seed = 43
+
+[[conditions]]
+name = "oldest-delete-25"
+intervention = "delete"
+policy = "oldest"
+fraction = 0.25
+protected_prefix = 1
+seed = 42
+
+[[conditions]]
+name = "newest-delete-25"
+intervention = "delete"
+policy = "newest"
+fraction = 0.25
+protected_prefix = 1
+seed = 42
+
+[[conditions]]
+name = "layer0-head0-k-zero-25"
+intervention = "zero"
+component = "k"
+layer = 0
+head = 0
+policy = "random"
+fraction = 0.25
+protected_prefix = 1
+seed = 42
+
+[[conditions]]
+name = "layer0-head0-v-zero-25"
+intervention = "zero"
+component = "v"
+layer = 0
+head = 0
+policy = "random"
+fraction = 0.25
+protected_prefix = 1
+seed = 42
+
+# Additional examples, disabled to keep the first full campaign manageable:
+# [[conditions]]
+# name = "all-layers-all-kv-heads-k-zero-25"
+# intervention = "zero"
+# component = "k"
+# layer = -1
+# head = -1
+# policy = "random"
+# fraction = 0.25
+# protected_prefix = 1
+# seed = 42

@@ -1,0 +1,18 @@
+{
+  "component": "v",
+  "context_size": 2048,
+  "continuation": " positive",
+  "flash_attention": "auto",
+  "fraction": 0.25,
+  "gpu_layers": 99,
+  "head": 0,
+  "intervention": "zero",
+  "layer": 0,
+  "model": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/qwen3-4b-instruct-2507-q4_k_m.gguf",
+  "policy": "random",
+  "prefill_batch": 1,
+  "prompt": "Classify the sentiment of the sentence as positive or negative.\nSentence: it 's a charming and often affecting journey . \nAnswer:",
+  "protected_prefix": 1,
+  "seed": 42,
+  "threads": 4
+}

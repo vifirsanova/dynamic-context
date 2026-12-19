@@ -1,0 +1,129 @@
+{
+  "checkpoint_schema": 1,
+  "payload": {
+    "measurement": {
+      "attempts": 1,
+      "gpu": {
+        "global_peak_mib": 637.0,
+        "gpu_index": 0,
+        "samples": 2,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "gpu_sample_log": "0, 637, 8188, 37\n0, 637, 8188, 75\n",
+      "worker_lifetime_peak_rss_kib": 938284,
+      "worker_request_wall_seconds": 0.462186137
+    },
+    "result": {
+      "ablated": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.168507458,
+        "mean_nll": 5.007115516742864,
+        "nll_per_token": [
+          5.007115516742864
+        ],
+        "perplexity": 149.47296147024787,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 160.23029675042633,
+        "zero_audit": {
+          "changed_bytes": 767,
+          "selected_bytes": 768,
+          "tensors": 1
+        }
+      },
+      "baseline": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.099203991,
+        "mean_nll": 4.967072734441778,
+        "nll_per_token": [
+          4.967072734441778
+        ],
+        "perplexity": 143.6058988972073,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 272.16646959294206,
+        "zero_audit": {
+          "changed_bytes": 0,
+          "selected_bytes": 0,
+          "tensors": 0
+        }
+      },
+      "config": {
+        "component": "k",
+        "context_size": 2048,
+        "continuation": " negative",
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers": 99,
+        "head": 0,
+        "intervention": "zero",
+        "layer": 0,
+        "model": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "policy": "random",
+        "prefill_batch": 1,
+        "prompt": "Classify the sentiment of the sentence as positive or negative.\nSentence: it 's a charming and often affecting journey . \nAnswer:",
+        "protected_prefix": 1,
+        "seed": 42,
+        "threads": 4
+      },
+      "continuation_token_ids": [
+        8225
+      ],
+      "delta_mean_nll": 0.04004278230108582,
+      "effective": {
+        "component": "k",
+        "context_size": 2048,
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers_requested": 99,
+        "head": 0,
+        "intervention": "zero",
+        "layer": 0,
+        "policy": "random",
+        "prefill_batch": 1,
+        "protected_prefix": 1,
+        "seed": 42,
+        "threads": 4
+      },
+      "eligible_positions": 24,
+      "prompt_token_ids": [
+        1957,
+        1437,
+        279,
+        25975,
+        315,
+        279,
+        11652,
+        438,
+        6785,
+        476,
+        8225,
+        624,
+        84564,
+        25,
+        432,
+        364,
+        82,
+        264,
+        34409,
+        323,
+        3545,
+        27887,
+        11618,
+        659,
+        715,
+        16141,
+        25
+      ],
+      "schema_version": 2,
+      "selected_positions": [
+        2,
+        6,
+        7,
+        10,
+        21,
+        23
+      ]
+    }
+  },
+  "sha256": "bd71afa25c3e6a8619a59c58b197b28fa860fffe923e6452e84b0ef7eb801f2e"
+}

@@ -1,0 +1,14 @@
+{
+  "candidate_runs": 42,
+  "case_rows": 42,
+  "status": "complete",
+  "tables": {
+    "cases.csv": "ab3df1699aeec7a89f3738ad7ab9dfca3fe7d41b9231e3e5b1e5e458c5f9908a",
+    "confusion.csv": "1a220ec110e8bc2600b6e09d3b3d96192cb528ea013ec37bb064cf5031e96e30",
+    "gpu-samples.csv": "e084a67f6f057cf28b5bbb9b4ce4c47483d1432d1b711027e361c40127185476",
+    "inference.csv": "11873a3a39460bb5ea7ceba91d44fa4dfbeab722a9768d83c7cbeb5d4582e0cc",
+    "measurements.csv": "1e633117a13cdc6f02c90b10536a40be41c39767d9dafb19be150b948036ef86",
+    "performance.csv": "528112566e561b5022e236bb5f7f254006f1508c40d6e82566d1d5b0bcb9be6d",
+    "summary.csv": "ebbcf5f9961b072833d7ec55be8769837ef911476d3bd66b1078ab20c3cbea84"
+  }
+}

@@ -1,0 +1,2 @@
+{"id":"demo-positive","prompt":"Classify the sentiment of this sentence. Answer positive or negative.\nSentence: The film was wonderfully entertaining and warm.\nAnswer:","label":"positive","candidates":{"positive":" positive","negative":" negative"}}
+{"id":"demo-negative","prompt":"Classify the sentiment of this sentence. Answer positive or negative.\nSentence: The story was dull, frustrating, and disappointing.\nAnswer:","label":"negative","candidates":{"positive":" positive","negative":" negative"}}

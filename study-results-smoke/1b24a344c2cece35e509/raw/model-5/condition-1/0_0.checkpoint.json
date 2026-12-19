@@ -1,0 +1,129 @@
+{
+  "checkpoint_schema": 1,
+  "payload": {
+    "measurement": {
+      "attempts": 1,
+      "gpu": {
+        "global_peak_mib": 839.0,
+        "gpu_index": 0,
+        "samples": 1,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "gpu_sample_log": "0, 839, 8188, 98\n",
+      "worker_lifetime_peak_rss_kib": 846696,
+      "worker_request_wall_seconds": 0.217862149
+    },
+    "result": {
+      "ablated": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.086991635,
+        "mean_nll": 4.413571145075142,
+        "nll_per_token": [
+          4.413571145075142
+        ],
+        "perplexity": 82.56378491306228,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 310.37466993234466,
+        "zero_audit": {
+          "changed_bytes": 0,
+          "selected_bytes": 0,
+          "tensors": 0
+        }
+      },
+      "baseline": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.081330975,
+        "mean_nll": 2.536329846642392,
+        "nll_per_token": [
+          2.536329846642392
+        ],
+        "perplexity": 12.63321992721514,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 331.9768390825267,
+        "zero_audit": {
+          "changed_bytes": 0,
+          "selected_bytes": 0,
+          "tensors": 0
+        }
+      },
+      "config": {
+        "component": "kv",
+        "context_size": 2048,
+        "continuation": " negative",
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers": 99,
+        "head": -1,
+        "intervention": "delete",
+        "layer": -1,
+        "model": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/qwen3-0.6b-q4_k_m.gguf",
+        "policy": "random",
+        "prefill_batch": 1,
+        "prompt": "Classify the sentiment of the sentence as positive or negative.\nSentence: it 's a charming and often affecting journey . \nAnswer:",
+        "protected_prefix": 1,
+        "seed": 43,
+        "threads": 4
+      },
+      "continuation_token_ids": [
+        8225
+      ],
+      "delta_mean_nll": 1.8772412984327502,
+      "effective": {
+        "component": "kv",
+        "context_size": 2048,
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers_requested": 99,
+        "head": -1,
+        "intervention": "delete",
+        "layer": -1,
+        "policy": "random",
+        "prefill_batch": 1,
+        "protected_prefix": 1,
+        "seed": 43,
+        "threads": 4
+      },
+      "eligible_positions": 24,
+      "prompt_token_ids": [
+        1957,
+        1437,
+        279,
+        25975,
+        315,
+        279,
+        11652,
+        438,
+        6785,
+        476,
+        8225,
+        624,
+        84564,
+        25,
+        432,
+        364,
+        82,
+        264,
+        34409,
+        323,
+        3545,
+        27887,
+        11618,
+        659,
+        715,
+        16141,
+        25
+      ],
+      "schema_version": 2,
+      "selected_positions": [
+        3,
+        13,
+        15,
+        17,
+        22,
+        23
+      ]
+    }
+  },
+  "sha256": "029adf8d1a883628a2ed3172e35beaf05684b2de06420d99f8a8a4f7e6bcefdf"
+}

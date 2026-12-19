@@ -1,0 +1,12 @@
+{
+  "continuation_count": 1,
+  "failure_count": 0,
+  "first_errors": [],
+  "kv_heads_reported": 8,
+  "layers": 28,
+  "max_prompt_tokens": 234,
+  "max_total_tokens": 354,
+  "model_architecture": "llama",
+  "passed": true,
+  "prompt_count": 1
+}

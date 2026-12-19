@@ -1,0 +1,129 @@
+{
+  "checkpoint_schema": 1,
+  "payload": {
+    "measurement": {
+      "attempts": 1,
+      "gpu": {
+        "global_peak_mib": 839.0,
+        "gpu_index": 0,
+        "samples": 1,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "gpu_sample_log": "0, 839, 8188, 97\n",
+      "worker_lifetime_peak_rss_kib": 846696,
+      "worker_request_wall_seconds": 0.221707056
+    },
+    "result": {
+      "ablated": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.096580359,
+        "mean_nll": 1.1227853246715362,
+        "nll_per_token": [
+          1.1227853246715362
+        ],
+        "perplexity": 3.073402716986506,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 279.55994655186566,
+        "zero_audit": {
+          "changed_bytes": 1535,
+          "selected_bytes": 1536,
+          "tensors": 1
+        }
+      },
+      "baseline": {
+        "decode_calls": 27,
+        "elapsed_seconds": 0.083414912,
+        "mean_nll": 1.073143582604306,
+        "nll_per_token": [
+          1.073143582604306
+        ],
+        "perplexity": 2.9245586564172092,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 323.68313233969485,
+        "zero_audit": {
+          "changed_bytes": 0,
+          "selected_bytes": 0,
+          "tensors": 0
+        }
+      },
+      "config": {
+        "component": "k",
+        "context_size": 2048,
+        "continuation": " positive",
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers": 99,
+        "head": 0,
+        "intervention": "zero",
+        "layer": 0,
+        "model": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/qwen3-0.6b-q4_k_m.gguf",
+        "policy": "random",
+        "prefill_batch": 1,
+        "prompt": "Classify the sentiment of the sentence as positive or negative.\nSentence: it 's a charming and often affecting journey . \nAnswer:",
+        "protected_prefix": 1,
+        "seed": 42,
+        "threads": 4
+      },
+      "continuation_token_ids": [
+        6785
+      ],
+      "delta_mean_nll": 0.049641742067230155,
+      "effective": {
+        "component": "k",
+        "context_size": 2048,
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers_requested": 99,
+        "head": 0,
+        "intervention": "zero",
+        "layer": 0,
+        "policy": "random",
+        "prefill_batch": 1,
+        "protected_prefix": 1,
+        "seed": 42,
+        "threads": 4
+      },
+      "eligible_positions": 24,
+      "prompt_token_ids": [
+        1957,
+        1437,
+        279,
+        25975,
+        315,
+        279,
+        11652,
+        438,
+        6785,
+        476,
+        8225,
+        624,
+        84564,
+        25,
+        432,
+        364,
+        82,
+        264,
+        34409,
+        323,
+        3545,
+        27887,
+        11618,
+        659,
+        715,
+        16141,
+        25
+      ],
+      "schema_version": 2,
+      "selected_positions": [
+        2,
+        6,
+        7,
+        10,
+        21,
+        23
+      ]
+    }
+  },
+  "sha256": "cc56e02168cf26e4cf8ff713ef4175cc5b675b85e73f9bd30fabd6f150edb18b"
+}

@@ -1,0 +1,130 @@
+{
+  "checkpoint_schema": 1,
+  "payload": {
+    "measurement": {
+      "attempts": 1,
+      "gpu": {
+        "global_peak_mib": 2379.0,
+        "gpu_index": 0,
+        "samples": 3,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "gpu_sample_log": "0, 2379, 8188, 100\n0, 2379, 8188, 65\n0, 2379, 8188, 99\n",
+      "worker_lifetime_peak_rss_kib": 2448896,
+      "worker_request_wall_seconds": 0.62115199
+    },
+    "result": {
+      "ablated": {
+        "decode_calls": 28,
+        "elapsed_seconds": 0.292247909,
+        "mean_nll": 7.266164637785664,
+        "nll_per_token": [
+          7.266164637785664
+        ],
+        "perplexity": 1431.051314046014,
+        "processed_tokens": 28,
+        "processed_tokens_per_second_including_intervention": 95.80906873143788,
+        "zero_audit": {
+          "changed_bytes": 1532,
+          "selected_bytes": 1536,
+          "tensors": 1
+        }
+      },
+      "baseline": {
+        "decode_calls": 28,
+        "elapsed_seconds": 0.281103091,
+        "mean_nll": 7.350368884497303,
+        "nll_per_token": [
+          7.350368884497303
+        ],
+        "perplexity": 1556.770690504373,
+        "processed_tokens": 28,
+        "processed_tokens_per_second_including_intervention": 99.60758489133795,
+        "zero_audit": {
+          "changed_bytes": 0,
+          "selected_bytes": 0,
+          "tensors": 0
+        }
+      },
+      "config": {
+        "component": "k",
+        "context_size": 2048,
+        "continuation": " negative",
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers": 99,
+        "head": 0,
+        "intervention": "zero",
+        "layer": 0,
+        "model": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+        "policy": "random",
+        "prefill_batch": 1,
+        "prompt": "Classify the sentiment of the sentence as positive or negative.\nSentence: it 's a charming and often affecting journey . \nAnswer:",
+        "protected_prefix": 1,
+        "seed": 42,
+        "threads": 4
+      },
+      "continuation_token_ids": [
+        8389
+      ],
+      "delta_mean_nll": -0.08420424671163929,
+      "effective": {
+        "component": "k",
+        "context_size": 2048,
+        "flash_attention": "auto",
+        "fraction": 0.25,
+        "gpu_layers_requested": 99,
+        "head": 0,
+        "intervention": "zero",
+        "layer": 0,
+        "policy": "random",
+        "prefill_batch": 1,
+        "protected_prefix": 1,
+        "seed": 42,
+        "threads": 4
+      },
+      "eligible_positions": 25,
+      "prompt_token_ids": [
+        128000,
+        1999,
+        1463,
+        279,
+        27065,
+        315,
+        279,
+        11914,
+        439,
+        6928,
+        477,
+        8389,
+        627,
+        85664,
+        25,
+        433,
+        364,
+        82,
+        264,
+        35509,
+        323,
+        3629,
+        28987,
+        11879,
+        662,
+        720,
+        16533,
+        25
+      ],
+      "schema_version": 2,
+      "selected_positions": [
+        5,
+        8,
+        13,
+        15,
+        22,
+        24
+      ]
+    }
+  },
+  "sha256": "9bc23817465b85a208b8f08401a0e3319261278fcae6c3085614fc416d4f659f"
+}

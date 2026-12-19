@@ -1,0 +1,12 @@
+{
+  "model": "/path/to/model.gguf",
+  "prompt": "Once upon a time there was a fox in the forest. One day",
+  "continuation": " the fox met a friend.",
+  "context_size": 512,
+  "threads": 4,
+  "gpu_layers": 0,
+  "policy": "random",
+  "fraction": 0.5,
+  "protected_prefix": 1,
+  "seed": 42
+}

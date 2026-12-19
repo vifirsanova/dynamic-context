@@ -1,0 +1,12 @@
+{
+  "continuation_count": 1,
+  "failure_count": 0,
+  "first_errors": [],
+  "kv_heads_reported": 2,
+  "layers": 36,
+  "max_prompt_tokens": 247,
+  "max_total_tokens": 373,
+  "model_architecture": "qwen2",
+  "passed": true,
+  "prompt_count": 1
+}
