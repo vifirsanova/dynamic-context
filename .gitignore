@@ -1,167 +1,35 @@
-# Extensions
-
-*.a
-*.bat
-*.bin
-*.d
-*.dll
-*.dot
-*.etag
-*.exe
-*.gcda
-*.gcno
-*.gcov
+# Model weights and incomplete downloads — do not commit
 *.gguf
-*.gguf.json
-*.lastModified
-*.log
-*.metallib
-*.o
-*.so
-*.swp
-*.tmp
+*.download-part
 
-# IDE / OS
+# Downloaded source datasets
+/data/*.zip
 
-.cache/
-.ccls-cache/
-.direnv/
-.DS_Store
-.envrc
-.idea/
-.swiftpm
-.vs/
-.vscode/
-nppBackup
-
-
-# Coverage
-
-gcovr-report/
-lcov-report/
-
-# Build Artifacts
-
-tags
-.build/
-build*
-release
-debug
-!build-info.cmake
-!build-info.cpp.in
-!build-info.sh
-!build.zig
-!docs/build.md
-/libllama.so
-/llama-*
-/vulkan-shaders-gen
-android-ndk-*
-arm_neon.h
-cmake-build-*
-CMakeSettings.json
+# Build products
+/build/
+/build-cuda/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
 compile_commands.json
-ggml-metal-embed.metal
-llama-batched-swift
-/rpc-server
-out/
-tmp/
-autogen-*.md
+*.o
+*.a
+*.so
 
-# Deprecated
+# Temporary files and run locks
+*.tmp
+*.partial
+*.partial.json
+**/.kv-study.lock
 
-/main
-/server
-
-# CI
-
-!.github/workflows/*.yml
-
-# Models
-
-models/*
-models-mnt
-!models/.editorconfig
-!models/ggml-vocab-*.gguf*
-!models/templates
-
-# Zig
-zig-out/
-zig-cache/
-
-# Logs
-
-ppl-*.txt
-qnt-*.txt
-perf-*.txt
-
-# Examples
-
-examples/jeopardy/results.txt
-tools/server/*.css.hpp
-tools/server/*.html.hpp
-tools/server/*.js.hpp
-tools/server/*.mjs.hpp
-tools/server/*.gz.hpp
-!build_64.sh
-!examples/*.bat
-!examples/*/*.kts
-!examples/*/*/*.kts
-!examples/sycl/*.bat
-!examples/sycl/*.sh
-
-# Server Web UI temporary files
-node_modules
-tools/server/webui/dist
-
-# Python
-
-/.venv
+# Python caches and virtual environments
 __pycache__/
-*/poetry.lock
-poetry.toml
+*.py[cod]
+.venv/
 
-# Nix
-/result
-
-# Test binaries
-/tests/test-backend-ops
-/tests/test-double-float
-/tests/test-grad0
-/tests/test-grammar-parser
-/tests/test-llama-grammar
-/tests/test-opt
-/tests/test-quantize-fns
-/tests/test-quantize-perf
-/tests/test-rope
-/tests/test-sampling
-/tests/test-tokenizer-0
-/tests/test-tokenizer-1-bpe
-/tests/test-tokenizer-1-spm
-
-# Scripts
-!/scripts/install-oneapi.bat
-
-# Test models for lora adapters
-/lora-tests
-
-# Local scripts
-/run-vim.sh
-/run-chat.sh
-.ccache/
-
-# IDE
-*.code-workspace
-.windsurf/
-
-# ContextLab native research runner: keep generated assets out of commits.
-/contextlab_cpp/vendor/llama.cpp-*.tar.gz
-/contextlab_cpp/vendor/*.part
-/contextlab_cpp/results/
-/contextlab_cpp/models/
-/contextlab_cpp/.cache/
-/contextlab_cpp/.work-build/
-/contextlab_cpp/build*/
-/contextlab_cpp/data/downloaded/
-
-# Keep the historical offline audit source despite the inherited build* rule.
-!/observed_results/anchors-ce93ce38d947/analysis/build_metadata_check.py
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
