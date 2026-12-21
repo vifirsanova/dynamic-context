@@ -1,0 +1,3 @@
+model,condition,metric,estimate,ci_low_95,ci_high_95,bootstrap_samples,resampling_unit,independent_units,test,p_value,permutation_samples,seed,examples
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B1024-smoke",delta_mean_nll,0.0073622241868120724,0.0065471205051415614,0.0082354766918307926,100,example_id,2,,,0,2026,2
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B8192-control",delta_mean_nll,0,0,0,100,example_id,2,,,0,2026,2

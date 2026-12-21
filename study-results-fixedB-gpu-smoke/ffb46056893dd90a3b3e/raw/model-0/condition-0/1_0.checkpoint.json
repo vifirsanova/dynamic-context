@@ -1,0 +1,180 @@
+{
+  "checkpoint_schema": 1,
+  "payload": {
+    "measurement": {
+      "attempts": 5,
+      "baseline_gpu": {
+        "global_peak_mib": 937.0,
+        "gpu_index": 0,
+        "samples": 1,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "baseline_gpu_sample_log": "0, 937, 8188, 29\n",
+      "baseline_request_wall_seconds": 0.122742615,
+      "gpu": {
+        "global_peak_mib": 929.0,
+        "gpu_index": 0,
+        "samples": 1,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "preparation_wall_seconds": 0.008710283,
+      "treatment_gpu": {
+        "global_peak_mib": 929.0,
+        "gpu_index": 0,
+        "samples": 1,
+        "status": "sampled_global_gpu_memory_not_process_specific",
+        "total_mib": 8188.0
+      },
+      "treatment_gpu_sample_log": "0, 929, 8188, 48\n",
+      "treatment_request_wall_seconds": 0.122357962,
+      "worker_lifetime_peak_rss_kib": 1266476,
+      "worker_request_wall_seconds": 0.245100577
+    },
+    "result": {
+      "ablated": {
+        "allocated_kv_bytes": 131072,
+        "allocated_kv_cells": 4,
+        "decode_calls": 27,
+        "device_allocated_kv_bytes": 131072,
+        "elapsed_seconds": 0.122054362,
+        "eviction_count": 23,
+        "host_allocated_kv_bytes": 0,
+        "kv_capacity_tokens": 4,
+        "mean_nll": 7.073774042357232,
+        "nll_per_token": [
+          9.203961543151635,
+          9.943465832410133,
+          6.9948998110953795,
+          6.5657918085735005,
+          2.6607512165555143
+        ],
+        "peak_live_kv_entries": 4,
+        "perplexity": 1180.5952534670305,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 221.21290511518137
+      },
+      "baseline": {
+        "allocated_kv_bytes": 8388608,
+        "allocated_kv_cells": 256,
+        "decode_calls": 27,
+        "device_allocated_kv_bytes": 8388608,
+        "elapsed_seconds": 0.122416412,
+        "eviction_count": 0,
+        "host_allocated_kv_bytes": 0,
+        "kv_capacity_tokens": 256,
+        "mean_nll": 4.224249215450657,
+        "nll_per_token": [
+          8.213159363069106,
+          5.846385472868061,
+          3.4014652466351905,
+          2.9315662485673606,
+          0.7286697461135674
+        ],
+        "peak_live_kv_entries": 27,
+        "perplexity": 68.32318829348561,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 220.55866169317233
+      },
+      "branch_result": {
+        "allocated_kv_bytes": 8388608,
+        "allocated_kv_cells": 256,
+        "decode_calls": 27,
+        "device_allocated_kv_bytes": 8388608,
+        "elapsed_seconds": 0.122416412,
+        "eviction_count": 0,
+        "host_allocated_kv_bytes": 0,
+        "kv_capacity_tokens": 256,
+        "mean_nll": 4.224249215450657,
+        "nll_per_token": [
+          8.213159363069106,
+          5.846385472868061,
+          3.4014652466351905,
+          2.9315662485673606,
+          0.7286697461135674
+        ],
+        "peak_live_kv_entries": 27,
+        "perplexity": 68.32318829348561,
+        "processed_tokens": 27,
+        "processed_tokens_per_second_including_intervention": 220.55866169317233
+      },
+      "config": {
+        "component": "kv",
+        "context_size": 256,
+        "continuation": " a green plant appeared.",
+        "flash_attention": "disabled",
+        "fraction": 0.0,
+        "gpu_layers": 99,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 4,
+        "layer": -1,
+        "method_id": "streamingllm-sink1",
+        "model": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+        "policy": "streamingllm",
+        "prefill_batch": 1,
+        "prompt": "A girl named Anna planted a tiny seed in her garden. She watered it every day. After a week",
+        "protected_prefix": 1,
+        "seed": 42,
+        "study_mode": "fixed_budget_online",
+        "threads": 4
+      },
+      "continuation_token_ids": [
+        264,
+        6307,
+        6136,
+        9922,
+        13
+      ],
+      "delta_mean_nll": 2.849524826906575,
+      "effective": {
+        "allocated_kv_bytes": 131072,
+        "allocated_kv_cells": 4,
+        "device_allocated_kv_bytes": 131072,
+        "execution_phase": "run",
+        "fixed_budget_branch": "fixed_budget",
+        "flash_attention": "disabled",
+        "gpu_layers_requested": 99,
+        "host_allocated_kv_bytes": 0,
+        "kv_capacity_tokens": 4,
+        "logical_context_size": 256,
+        "policy": "streamingllm",
+        "prefill_batch": 1,
+        "protected_prefix": 1,
+        "seed": 42,
+        "study_mode": "fixed_budget_online",
+        "threads": 4
+      },
+      "eligible_positions": null,
+      "prompt_token_ids": [
+        128000,
+        32,
+        3828,
+        7086,
+        24101,
+        39441,
+        264,
+        13987,
+        10533,
+        304,
+        1077,
+        13863,
+        13,
+        3005,
+        3090,
+        291,
+        433,
+        1475,
+        1938,
+        13,
+        4740,
+        264,
+        2046
+      ],
+      "schema_version": 3,
+      "selected_positions": []
+    }
+  },
+  "sha256": "003f7891759b629b165c3e40a1981345a31f332bdd1b98745abc1549378d4fb7"
+}

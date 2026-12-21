@@ -1,0 +1,5 @@
+model,condition,id,cluster_id,task,gold,prediction_baseline,prediction_ablated,tokens,gold_nll_baseline,gold_nll_ablated,delta_gold_nll
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B1024-smoke","qwen3-smoke-1","qwen3-smoke-1",perplexity,"","","",799,98.759891812924991,105.34003768969779,6.5801458767728036
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B1024-smoke","qwen3-smoke-2","qwen3-smoke-2",perplexity,"","","",856,99.420224349883227,105.0245595022844,5.6043351524011769
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B8192-control","qwen3-smoke-1","qwen3-smoke-1",perplexity,"","","",799,98.759891812924991,98.759891812924991,0
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B8192-control","qwen3-smoke-2","qwen3-smoke-2",perplexity,"","","",856,99.420224349883227,99.420224349883227,0

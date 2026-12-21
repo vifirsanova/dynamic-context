@@ -1333,6 +1333,20 @@ size_t llama_kv_cache::total_size() const {
     return size;
 }
 
+size_t llama_kv_cache::get_allocated_size() const {
+    return total_size();
+}
+
+size_t llama_kv_cache::get_device_allocated_size() const {
+    size_t size = 0;
+    for (const auto & buf : bufs) {
+        if (!ggml_backend_buft_is_host(ggml_backend_buffer_get_type(buf.get()))) {
+            size += ggml_backend_buffer_get_size(buf.get());
+        }
+    }
+    return size;
+}
+
 size_t llama_kv_cache::size_k_bytes() const {
     size_t size_k_bytes = 0;
 

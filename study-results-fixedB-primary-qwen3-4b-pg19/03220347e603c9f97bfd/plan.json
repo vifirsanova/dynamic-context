@@ -1,0 +1,2908 @@
+{
+  "baseline_tolerance": 0.0001,
+  "bootstrap_independent_units": 100,
+  "bootstrap_samples": 100000,
+  "bootstrap_seed": 2026,
+  "bootstrap_unit": "cluster_id",
+  "conditions": [
+    {
+      "kv_capacity_tokens": 1024,
+      "method_id": "sliding-window",
+      "name": "sliding-window-B1024",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 1024,
+        "layer": -1,
+        "method_id": "sliding-window",
+        "policy": "sliding_window",
+        "protected_prefix": 0,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 2048,
+      "method_id": "sliding-window",
+      "name": "sliding-window-B2048",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 2048,
+        "layer": -1,
+        "method_id": "sliding-window",
+        "policy": "sliding_window",
+        "protected_prefix": 0,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 4096,
+      "method_id": "sliding-window",
+      "name": "sliding-window-B4096",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 4096,
+        "layer": -1,
+        "method_id": "sliding-window",
+        "policy": "sliding_window",
+        "protected_prefix": 0,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 8192,
+      "method_id": "sliding-window",
+      "name": "sliding-window-B8192",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 8192,
+        "layer": -1,
+        "method_id": "sliding-window",
+        "policy": "sliding_window",
+        "protected_prefix": 0,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 16384,
+      "method_id": "sliding-window",
+      "name": "sliding-window-B16384",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 16384,
+        "layer": -1,
+        "method_id": "sliding-window",
+        "policy": "sliding_window",
+        "protected_prefix": 0,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 32768,
+      "method_id": "sliding-window",
+      "name": "sliding-window-B32768",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 32768,
+        "layer": -1,
+        "method_id": "sliding-window",
+        "policy": "sliding_window",
+        "protected_prefix": 0,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 1024,
+      "method_id": "streamingllm-sink4",
+      "name": "streamingllm-sink4-B1024",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 1024,
+        "layer": -1,
+        "method_id": "streamingllm-sink4",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 2048,
+      "method_id": "streamingllm-sink4",
+      "name": "streamingllm-sink4-B2048",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 2048,
+        "layer": -1,
+        "method_id": "streamingllm-sink4",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 4096,
+      "method_id": "streamingllm-sink4",
+      "name": "streamingllm-sink4-B4096",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 4096,
+        "layer": -1,
+        "method_id": "streamingllm-sink4",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 8192,
+      "method_id": "streamingllm-sink4",
+      "name": "streamingllm-sink4-B8192",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 8192,
+        "layer": -1,
+        "method_id": "streamingllm-sink4",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 16384,
+      "method_id": "streamingllm-sink4",
+      "name": "streamingllm-sink4-B16384",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 16384,
+        "layer": -1,
+        "method_id": "streamingllm-sink4",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 32768,
+      "method_id": "streamingllm-sink4",
+      "name": "streamingllm-sink4-B32768",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 32768,
+        "layer": -1,
+        "method_id": "streamingllm-sink4",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    }
+  ],
+  "context_size": 65536,
+  "dataset_format": "jsonl",
+  "dataset_path": "/home/vector/Downloads/kv-research/llama-dynamic-context/data/pg19-qwen3-4b-c65536.jsonl",
+  "dataset_sha256": "8cad2fc72eda32a9144a7e4c6ff389fe32238a2759f64050ceaa387e36780002",
+  "examples": [
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-10146",
+      "id": "pg19-test-ebook-10146::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-10321",
+      "id": "pg19-test-ebook-10321::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-10356",
+      "id": "pg19-test-ebook-10356::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-10762",
+      "id": "pg19-test-ebook-10762::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-12204",
+      "id": "pg19-test-ebook-12204::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-15562",
+      "id": "pg19-test-ebook-15562::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-22424",
+      "id": "pg19-test-ebook-22424::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-22424",
+      "id": "pg19-test-ebook-22424::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-22424",
+      "id": "pg19-test-ebook-22424::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-24553",
+      "id": "pg19-test-ebook-24553::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-2544",
+      "id": "pg19-test-ebook-2544::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-2544",
+      "id": "pg19-test-ebook-2544::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-25646",
+      "id": "pg19-test-ebook-25646::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-25773",
+      "id": "pg19-test-ebook-25773::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-25773",
+      "id": "pg19-test-ebook-25773::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-25773",
+      "id": "pg19-test-ebook-25773::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-25773",
+      "id": "pg19-test-ebook-25773::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-25830",
+      "id": "pg19-test-ebook-25830::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26183",
+      "id": "pg19-test-ebook-26183::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26183",
+      "id": "pg19-test-ebook-26183::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26183",
+      "id": "pg19-test-ebook-26183::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26183",
+      "id": "pg19-test-ebook-26183::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26239",
+      "id": "pg19-test-ebook-26239::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26239",
+      "id": "pg19-test-ebook-26239::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26493",
+      "id": "pg19-test-ebook-26493::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26493",
+      "id": "pg19-test-ebook-26493::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26493",
+      "id": "pg19-test-ebook-26493::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26493",
+      "id": "pg19-test-ebook-26493::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26493",
+      "id": "pg19-test-ebook-26493::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-26618",
+      "id": "pg19-test-ebook-26618::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-27454",
+      "id": "pg19-test-ebook-27454::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-27454",
+      "id": "pg19-test-ebook-27454::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-27454",
+      "id": "pg19-test-ebook-27454::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28444",
+      "id": "pg19-test-ebook-28444::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28988",
+      "id": "pg19-test-ebook-28988::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28988",
+      "id": "pg19-test-ebook-28988::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28988",
+      "id": "pg19-test-ebook-28988::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28988",
+      "id": "pg19-test-ebook-28988::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28988",
+      "id": "pg19-test-ebook-28988::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28988",
+      "id": "pg19-test-ebook-28988::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-28988",
+      "id": "pg19-test-ebook-28988::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-29594",
+      "id": "pg19-test-ebook-29594::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-29973",
+      "id": "pg19-test-ebook-29973::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-10"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-11"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-12"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-13"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-14"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-15"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-16"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-17"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-18"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-19"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-20"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-21"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-22"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-23"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-24"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-25"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-26"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-27"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-28"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-29"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-30"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-31"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30312",
+      "id": "pg19-test-ebook-30312::window-32"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30752",
+      "id": "pg19-test-ebook-30752::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30754",
+      "id": "pg19-test-ebook-30754::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30909",
+      "id": "pg19-test-ebook-30909::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-30981",
+      "id": "pg19-test-ebook-30981::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-31065",
+      "id": "pg19-test-ebook-31065::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3129",
+      "id": "pg19-test-ebook-3129::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-31974",
+      "id": "pg19-test-ebook-31974::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3247",
+      "id": "pg19-test-ebook-3247::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3247",
+      "id": "pg19-test-ebook-3247::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3247",
+      "id": "pg19-test-ebook-3247::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3247",
+      "id": "pg19-test-ebook-3247::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-32761",
+      "id": "pg19-test-ebook-32761::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-32761",
+      "id": "pg19-test-ebook-32761::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-32761",
+      "id": "pg19-test-ebook-32761::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-32761",
+      "id": "pg19-test-ebook-32761::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3340",
+      "id": "pg19-test-ebook-3340::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3340",
+      "id": "pg19-test-ebook-3340::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-33426",
+      "id": "pg19-test-ebook-33426::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-33426",
+      "id": "pg19-test-ebook-33426::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-33426",
+      "id": "pg19-test-ebook-33426::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-33756",
+      "id": "pg19-test-ebook-33756::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-34467",
+      "id": "pg19-test-ebook-34467::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-35205",
+      "id": "pg19-test-ebook-35205::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-35205",
+      "id": "pg19-test-ebook-35205::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-35246",
+      "id": "pg19-test-ebook-35246::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-10"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-11"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-12"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-13"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-14"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-15"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3608",
+      "id": "pg19-test-ebook-3608::window-16"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-36256",
+      "id": "pg19-test-ebook-36256::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37006",
+      "id": "pg19-test-ebook-37006::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37328",
+      "id": "pg19-test-ebook-37328::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37403",
+      "id": "pg19-test-ebook-37403::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37443",
+      "id": "pg19-test-ebook-37443::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3754",
+      "id": "pg19-test-ebook-3754::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3754",
+      "id": "pg19-test-ebook-3754::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3754",
+      "id": "pg19-test-ebook-3754::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3754",
+      "id": "pg19-test-ebook-3754::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-37702",
+      "id": "pg19-test-ebook-37702::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-38106",
+      "id": "pg19-test-ebook-38106::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-38106",
+      "id": "pg19-test-ebook-38106::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-3890",
+      "id": "pg19-test-ebook-3890::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-38929",
+      "id": "pg19-test-ebook-38929::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-38955",
+      "id": "pg19-test-ebook-38955::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-4047",
+      "id": "pg19-test-ebook-4047::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-4047",
+      "id": "pg19-test-ebook-4047::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-4047",
+      "id": "pg19-test-ebook-4047::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-4047",
+      "id": "pg19-test-ebook-4047::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-4047",
+      "id": "pg19-test-ebook-4047::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-4047",
+      "id": "pg19-test-ebook-4047::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-40579",
+      "id": "pg19-test-ebook-40579::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-40579",
+      "id": "pg19-test-ebook-40579::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-40700",
+      "id": "pg19-test-ebook-40700::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-4128",
+      "id": "pg19-test-ebook-4128::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-41603",
+      "id": "pg19-test-ebook-41603::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-41607",
+      "id": "pg19-test-ebook-41607::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42081",
+      "id": "pg19-test-ebook-42081::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-42655",
+      "id": "pg19-test-ebook-42655::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-43536",
+      "id": "pg19-test-ebook-43536::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-43845",
+      "id": "pg19-test-ebook-43845::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-44099",
+      "id": "pg19-test-ebook-44099::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-44557",
+      "id": "pg19-test-ebook-44557::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-10"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-11"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-12"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-13"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-14"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-15"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-16"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-17"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-18"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-19"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-20"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-21"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-22"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-23"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-24"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-25"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-26"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-27"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-28"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-29"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-30"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-31"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-32"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-33"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-34"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-35"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-36"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-37"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-38"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-39"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-40"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-41"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-42"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-43"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-44"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-45"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-46"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-47"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-48"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-49"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-50"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-51"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-52"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-53"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-54"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-55"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-56"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-57"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-58"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-59"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-60"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-61"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-62"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-63"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-64"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-65"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45313",
+      "id": "pg19-test-ebook-45313::window-66"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45881",
+      "id": "pg19-test-ebook-45881::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-45888",
+      "id": "pg19-test-ebook-45888::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-46915",
+      "id": "pg19-test-ebook-46915::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-46915",
+      "id": "pg19-test-ebook-46915::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-46915",
+      "id": "pg19-test-ebook-46915::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-47068",
+      "id": "pg19-test-ebook-47068::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-47068",
+      "id": "pg19-test-ebook-47068::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-47558",
+      "id": "pg19-test-ebook-47558::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-47581",
+      "id": "pg19-test-ebook-47581::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-47676",
+      "id": "pg19-test-ebook-47676::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-47676",
+      "id": "pg19-test-ebook-47676::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-48693",
+      "id": "pg19-test-ebook-48693::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-48693",
+      "id": "pg19-test-ebook-48693::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-49078",
+      "id": "pg19-test-ebook-49078::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-49529",
+      "id": "pg19-test-ebook-49529::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-49529",
+      "id": "pg19-test-ebook-49529::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-49596",
+      "id": "pg19-test-ebook-49596::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-50287",
+      "id": "pg19-test-ebook-50287::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-51410",
+      "id": "pg19-test-ebook-51410::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-53345",
+      "id": "pg19-test-ebook-53345::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-53345",
+      "id": "pg19-test-ebook-53345::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5396",
+      "id": "pg19-test-ebook-5396::window-10"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-54537",
+      "id": "pg19-test-ebook-54537::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-54624",
+      "id": "pg19-test-ebook-54624::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55339",
+      "id": "pg19-test-ebook-55339::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55339",
+      "id": "pg19-test-ebook-55339::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55339",
+      "id": "pg19-test-ebook-55339::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55339",
+      "id": "pg19-test-ebook-55339::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55339",
+      "id": "pg19-test-ebook-55339::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55339",
+      "id": "pg19-test-ebook-55339::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-10"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-11"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-12"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-13"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-14"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-15"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-55871",
+      "id": "pg19-test-ebook-55871::window-16"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-56410",
+      "id": "pg19-test-ebook-56410::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5734",
+      "id": "pg19-test-ebook-5734::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5734",
+      "id": "pg19-test-ebook-5734::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5734",
+      "id": "pg19-test-ebook-5734::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5734",
+      "id": "pg19-test-ebook-5734::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5734",
+      "id": "pg19-test-ebook-5734::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5770",
+      "id": "pg19-test-ebook-5770::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-57791",
+      "id": "pg19-test-ebook-57791::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-58473",
+      "id": "pg19-test-ebook-58473::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-58553",
+      "id": "pg19-test-ebook-58553::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-58598",
+      "id": "pg19-test-ebook-58598::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5956",
+      "id": "pg19-test-ebook-5956::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5962",
+      "id": "pg19-test-ebook-5962::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5962",
+      "id": "pg19-test-ebook-5962::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5962",
+      "id": "pg19-test-ebook-5962::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-5962",
+      "id": "pg19-test-ebook-5962::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6412",
+      "id": "pg19-test-ebook-6412::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-10"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-6941",
+      "id": "pg19-test-ebook-6941::window-11"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7412",
+      "id": "pg19-test-ebook-7412::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-3"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-4"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-5"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-6"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-7"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-8"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-9"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-10"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-7987",
+      "id": "pg19-test-ebook-7987::window-11"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-8197",
+      "id": "pg19-test-ebook-8197::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-8559",
+      "id": "pg19-test-ebook-8559::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-860",
+      "id": "pg19-test-ebook-860::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-8788",
+      "id": "pg19-test-ebook-8788::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-9315",
+      "id": "pg19-test-ebook-9315::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-9931",
+      "id": "pg19-test-ebook-9931::window-0"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-9931",
+      "id": "pg19-test-ebook-9931::window-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-9931",
+      "id": "pg19-test-ebook-9931::window-2"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "pg19-test-ebook-9931",
+      "id": "pg19-test-ebook-9931::window-3"
+    }
+  ],
+  "flash_attention_requested": "auto",
+  "gpu_layers_requested": 16,
+  "gpu_measurement_scope": "sampled global device memory per branch; not process-specific",
+  "model_order": [
+    {
+      "name": "qwen3-4b-instruct-2507-q4_k_m",
+      "path": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/qwen3-4b-instruct-2507-q4_k_m.gguf",
+      "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+    }
+  ],
+  "monitor_gpu": true,
+  "permutation_samples": 0,
+  "prefill_batch": 1,
+  "prepared_path": "/home/vector/Downloads/kv-research/llama-dynamic-context/data/pg19-qwen3-4b-c65536.jsonl",
+  "prepared_sha256": "8cad2fc72eda32a9144a7e4c6ff389fe32238a2759f64050ceaa387e36780002",
+  "process_memory_scope": "runner-worker peak RSS per reset request via /proc/PID/clear_refs and VmHWM; study-process peak recorded separately",
+  "quality_gate": {
+    "bootstrap_samples": 100000,
+    "confidence_bound": "one_sided_upper_percentile_of_paired_cluster_bootstrap",
+    "confidence_level": 0.95,
+    "decision_rule": "paired_cluster_bootstrap_bonferroni_one_sided",
+    "effect_direction": "treatment_minus_full_cache",
+    "family_tests": 12,
+    "harm_transform": "identity",
+    "independent_units": 100,
+    "metric": "mean_nll",
+    "multiplicity_scope": "all_model_method_capacity_tests",
+    "noninferiority_margin": 0.04879016416943205,
+    "per_test_confidence_level": 0.9958333333333333,
+    "resampling_unit": "cluster_id"
+  },
+  "task": "perplexity",
+  "threads": 8
+}

@@ -1,0 +1,4 @@
+Base git commit: 821dbc17269e782c81d4c96e7693b708ea4338fe
+Prepared JSONL SHA-256: 8cad2fc72eda32a9144a7e4c6ff389fe32238a2759f64050ceaa387e36780002
+Overlay revision: short-prompt fixed_budget_online preflight fix plus multi-identity smoke-verifier fix; dataset and primary parameters unchanged.
+Sandbox validation: CPU integration accepts 2-token prompt with protected_prefix=4 at B=8; postfill still rejects; CTest 5/5 passed. Target CUDA preflight remains required.

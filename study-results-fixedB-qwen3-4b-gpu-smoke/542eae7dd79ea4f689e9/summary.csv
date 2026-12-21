@@ -1,0 +1,3 @@
+model,condition,task,examples,clusters,tokens,baseline_mean_nll,ablated_mean_nll,delta_mean_nll,baseline_perplexity,ablated_perplexity,baseline_accuracy,ablated_accuracy,baseline_macro_f1,ablated_macro_f1
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B1024-smoke",perplexity,2,2,1655,0.11974629375396267,0.12710851794077474,0.0073622241868120724,1.1272108348693897,1.1355402375838353,,,,
+"qwen3-4b-instruct-2507-q4_k_m-smoke","streaming-sink4-B8192-control",perplexity,2,2,1655,0.11974629375396267,0.11974629375396267,0,1.1272108348693897,1.1272108348693897,,,,

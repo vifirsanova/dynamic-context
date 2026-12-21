@@ -1,0 +1,45 @@
+{
+  "continuation_count": 376,
+  "failure_count": 8,
+  "first_errors": [
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-12204::window-0"
+    },
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-26618::window-0"
+    },
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-31974::window-0"
+    },
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-37443::window-0"
+    },
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-43845::window-0"
+    },
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-54624::window-0"
+    },
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-8788::window-0"
+    },
+    {
+      "error": "prompt too short for protected prefix",
+      "id": "pg19-test-ebook-9315::window-0"
+    }
+  ],
+  "kv_heads_reported": 8,
+  "layers": 36,
+  "max_prompt_tokens": 49152,
+  "max_total_tokens": 65536,
+  "model_architecture": "qwen3",
+  "passed": false,
+  "prompt_count": 376
+}

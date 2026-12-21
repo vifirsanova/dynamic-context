@@ -1,0 +1,53 @@
+# GPU/mechanics smoke only. Synthetic two-example dataset; NOT the primary experiment.
+# Paths are relative to this TOML in kv_ablation/.
+[experiment]
+runner = "../build-cuda/bin/kv-ablation"
+output_dir = "../study-results-fixedB-gpu-smoke"
+context_size = 256
+prefill_batch = 1
+threads = 4
+gpu_layers = 99
+flash_attention = "disabled"
+worker_timeout_seconds = 0
+worker_retries = 1
+monitor_gpu = true
+monitor_gpu_index = 0
+baseline_tolerance = 0.0001
+bootstrap_samples = 100
+permutation_samples = 100
+bootstrap_seed = 2026
+
+[dataset]
+task = "perplexity"
+format = "jsonl"
+path = "datasets/demo-perplexity.jsonl"
+max_examples = 2
+
+[[models]]
+name = "llama-3.2-1b-instruct-q4_k_m-smoke"
+path = "../models/Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+
+[[conditions]]
+name = "streaming-B4"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink1"
+policy = "streamingllm"
+protected_prefix = 1
+seed = 42
+kv_capacity_tokens = 4
+
+[[conditions]]
+name = "streaming-B256"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink1"
+policy = "streamingllm"
+protected_prefix = 1
+seed = 42
+kv_capacity_tokens = 256
+
+[quality_gate]
+# Smoke-only exact no-eviction control for B=256; not a selected scientific gate.
+metric = "mean_nll"
+noninferiority_margin = 0.0
+confidence_level = 0.95
+decision_rule = "paired_example_bootstrap_one_sided_percentile"

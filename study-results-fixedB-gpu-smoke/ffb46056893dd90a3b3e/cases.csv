@@ -1,0 +1,5 @@
+model,condition,id,task,gold,prediction_baseline,prediction_ablated,tokens,gold_nll_baseline,gold_nll_ablated,delta_gold_nll
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-001",perplexity,"","","",7,15.845984201708827,30.042719361928725,14.196735160219898
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-002",perplexity,"","","",5,21.121246077253286,35.36887021178616,14.247624134532874
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B256","demo-001",perplexity,"","","",7,15.845984201708827,15.845984201708827,0
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B256","demo-002",perplexity,"","","",5,21.121246077253286,21.121246077253286,0

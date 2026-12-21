@@ -19644,6 +19644,13 @@ struct llm_build_apertus : public llm_graph_context {
 llama_memory_i * llama_model::create_memory(const llama_memory_params & params, const llama_cparams & cparams) const {
     llama_memory_i * res;
 
+    // The initial fixed-capacity experiment is limited to the ordinary dense KV cache.
+    // Do not silently apply a smaller attention capacity to hybrid/recurrent/SWA layouts.
+    if (cparams.n_ctx_kv != cparams.n_ctx &&
+            (llm_arch_is_recurrent(arch) || llm_arch_is_hybrid(arch) || hparams.swa_type != LLAMA_SWA_TYPE_NONE)) {
+        throw std::runtime_error("custom physical KV capacity is currently supported only for ordinary dense KV caches");
+    }
+
     switch (arch) {
         // Models that need specific instantiation should be handled in the
         // switch statement
@@ -19710,10 +19717,10 @@ llama_memory_i * llama_model::create_memory(const llama_memory_params & params, 
                         /* filter_attn       */ std::move(filter_attn),
                         /* filter_recr       */ std::move(filter_recr));
                 } else {
-                    uint32_t n_ctx_per_stream = cparams.n_ctx;
+                    uint32_t n_ctx_per_stream = cparams.n_ctx_kv;
 
                     if (!cparams.kv_unified) {
-                        n_ctx_per_stream = (cparams.n_ctx + cparams.n_seq_max - 1)/cparams.n_seq_max;
+                        n_ctx_per_stream = (cparams.n_ctx_kv + cparams.n_seq_max - 1)/cparams.n_seq_max;
                     }
 
                     llama_memory_i::layer_reuse_cb reuse = nullptr;

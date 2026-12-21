@@ -154,6 +154,8 @@ public:
 
     uint32_t get_size()     const;
     uint32_t get_n_stream() const;
+    size_t get_allocated_size() const;
+    size_t get_device_allocated_size() const;
 
     bool get_has_shift() const;
 

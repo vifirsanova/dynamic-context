@@ -1,0 +1,18 @@
+{
+  "candidate_runs": 4,
+  "case_rows": 4,
+  "status": "complete",
+  "study_process_memory_scope": "kv-study process lifetime VmHWM; runner worker peaks are separately reset and recorded per request",
+  "study_process_peak_rss_kib": 11420,
+  "tables": {
+    "b-star.csv": "ff931119312ba45fb356ad68b4624be5f69a234ac2de0d04f05ee071d4832677",
+    "capacity-gates.csv": "7ae02b7c98a98c9f72ef7a413ff74e19779e1d60ec0d8d218c113ae1b9f42106",
+    "cases.csv": "c48be29ed3448201d84346f77978aaae5112347feddaaad1e0acbef2d2600587",
+    "confusion.csv": "1a220ec110e8bc2600b6e09d3b3d96192cb528ea013ec37bb064cf5031e96e30",
+    "gpu-samples.csv": "6892e735aeb28ee6fb32a4fa384e23e8e919580e1237373eb9de3fd86f394958",
+    "inference.csv": "d941ae680cdcc4f22310a33c34c8e5a3c078c7d6f55f0321b1520197d2879b28",
+    "measurements.csv": "4e772b5e79bd2451389f427a0a35ef5e7170405b7c3928ee988d880938ed64a6",
+    "performance.csv": "6975fe24a5522ae8f4977a075367441b326e5c1a269d4d82710d4385cd48af93",
+    "summary.csv": "e471b696fbb95b5f04f6f4d18ca5b2d7ca94835be373330cd29bd280f6414e38"
+  }
+}

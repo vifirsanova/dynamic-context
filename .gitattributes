@@ -12,7 +12,6 @@
 /docs/REPO_UPDATE_RU.md -text
 /docs/repo_update_checks.json -text
 /docs/archive/** -text
-
 # Frozen evidence/licenses intentionally retain CRLF, EOF blank lines and spaces.
 # Whitespace checks stay enabled for current runtime and utility source code.
 /observed_results/** -whitespace
@@ -22,3 +21,5 @@
 /contextlab_cpp/third_party/JSON_LICENSE -whitespace
 /contextlab_cpp/validation/anchors-v1/unit_cuda_build.txt -whitespace
 /contextlab_cpp/validation/anchors-v1/unit_reference.txt -whitespace
+*.jsonl filter=lfs diff=lfs merge=lfs -text
+*.json filter=lfs diff=lfs merge=lfs -text

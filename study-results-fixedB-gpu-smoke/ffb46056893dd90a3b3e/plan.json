@@ -1,0 +1,93 @@
+{
+  "baseline_tolerance": 0.0001,
+  "bootstrap_samples": 100,
+  "bootstrap_seed": 2026,
+  "conditions": [
+    {
+      "kv_capacity_tokens": 4,
+      "method_id": "streamingllm-sink1",
+      "name": "streaming-B4",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 4,
+        "layer": -1,
+        "method_id": "streamingllm-sink1",
+        "policy": "streamingllm",
+        "protected_prefix": 1,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 256,
+      "method_id": "streamingllm-sink1",
+      "name": "streaming-B256",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 256,
+        "layer": -1,
+        "method_id": "streamingllm-sink1",
+        "policy": "streamingllm",
+        "protected_prefix": 1,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    }
+  ],
+  "context_size": 256,
+  "dataset_format": "jsonl",
+  "dataset_path": "/home/vector/Downloads/kv-research/llama-dynamic-context/kv_ablation/datasets/demo-perplexity.jsonl",
+  "dataset_sha256": "bc4235716c4ebd719275b63f4fd67977f1229482ec7a4e02fe1f18911f330a75",
+  "examples": [
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "id": "demo-001"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "id": "demo-002"
+    }
+  ],
+  "flash_attention_requested": "disabled",
+  "gpu_layers_requested": 99,
+  "gpu_measurement_scope": "sampled global device memory per branch; not process-specific",
+  "model_order": [
+    {
+      "name": "llama-3.2-1b-instruct-q4_k_m-smoke",
+      "path": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+      "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83"
+    }
+  ],
+  "monitor_gpu": true,
+  "permutation_samples": 100,
+  "prefill_batch": 1,
+  "prepared_path": "/home/vector/Downloads/kv-research/llama-dynamic-context/kv_ablation/datasets/demo-perplexity.jsonl",
+  "prepared_sha256": "bc4235716c4ebd719275b63f4fd67977f1229482ec7a4e02fe1f18911f330a75",
+  "quality_gate": {
+    "bootstrap_samples": 100,
+    "confidence_bound": "one_sided_upper_percentile_of_paired_example_bootstrap",
+    "confidence_level": 0.95,
+    "decision_rule": "paired_example_bootstrap_one_sided_percentile",
+    "effect_direction": "treatment_minus_full_cache",
+    "family_tests": 2,
+    "harm_transform": "identity",
+    "metric": "mean_nll",
+    "multiplicity_scope": "none",
+    "noninferiority_margin": 0.0,
+    "per_test_confidence_level": 0.95
+  },
+  "task": "perplexity",
+  "threads": 4
+}

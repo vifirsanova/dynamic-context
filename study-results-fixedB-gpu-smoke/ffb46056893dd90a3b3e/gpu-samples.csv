@@ -1,0 +1,12 @@
+model,condition,id,candidate,branch,raw_nvidia_smi_line
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-001","__continuation__","full_cache","0, 11, 8188, 0"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-001","__continuation__","full_cache","0, 145, 8188, 0"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-001","__continuation__","full_cache","0, 909, 8188, 2"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-001","__continuation__","full_cache","0, 937, 8188, 76"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-001","__continuation__","fixed_budget","0, 929, 8188, 96"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-002","__continuation__","full_cache","0, 937, 8188, 29"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4","demo-002","__continuation__","fixed_budget","0, 929, 8188, 48"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B256","demo-001","__continuation__","full_cache","0, 937, 8188, 48"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B256","demo-001","__continuation__","fixed_budget","0, 937, 8188, 22"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B256","demo-002","__continuation__","full_cache","0, 937, 8188, 0"
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B256","demo-002","__continuation__","fixed_budget","0, 937, 8188, 83"

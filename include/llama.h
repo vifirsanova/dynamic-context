@@ -302,7 +302,8 @@ extern "C" {
     // NOTE: changing the default values of parameters marked as [EXPERIMENTAL] may cause crashes or incorrect results in certain configurations
     //       https://github.com/ggml-org/llama.cpp/pull/7544
     struct llama_context_params {
-        uint32_t n_ctx;             // text context, 0 = from model
+        uint32_t n_ctx;             // logical text context / maximum position range, 0 = from model
+        uint32_t n_ctx_kv;          // physical KV cache capacity in token slots, 0 = n_ctx; custom smaller values require a dense KV cache
         uint32_t n_batch;           // logical maximum batch size that can be submitted to llama_decode
         uint32_t n_ubatch;          // physical maximum batch size
         uint32_t n_seq_max;         // max number of sequences (i.e. distinct states for recurrent models)
@@ -648,6 +649,21 @@ extern "C" {
             const llama_pos * positions, size_t n_positions,
             int32_t layer, int32_t head, int32_t component,
             struct llama_kv_zero_audit * audit);
+
+    // Experimental runtime audit for dense KV cache allocation. Returns false
+    // for memory layouts that are not represented by llama_kv_cache. The byte
+    // totals sum the actual KV backend buffers; device bytes are non-host buffers.
+    struct llama_kv_cache_info {
+        uint64_t capacity_cells;
+        uint64_t live_cells;
+        uint32_t n_streams;
+        uint64_t allocated_bytes;
+        uint64_t host_allocated_bytes;
+        uint64_t device_allocated_bytes;
+    };
+    LLAMA_API bool llama_kv_cache_get_info(
+            const struct llama_context * ctx,
+            struct llama_kv_cache_info * info);
 
     // Removes all tokens that belong to the specified sequence and have positions in [p0, p1)
     // Returns false if a partial sequence cannot be removed. Removing a whole sequence never fails

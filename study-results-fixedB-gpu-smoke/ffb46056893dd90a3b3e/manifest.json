@@ -1,0 +1,28 @@
+{
+  "config_sha256": "4cd83806fdb21c77d34e5382c07281a1955085348c336208dfb2961f73c246c3",
+  "dataset_sha256": "bc4235716c4ebd719275b63f4fd67977f1229482ec7a4e02fe1f18911f330a75",
+  "environment": {
+    "cuda_visible_devices": "<unset>",
+    "kernel": "7.3.6-arch1-2",
+    "machine": "x86_64",
+    "nvidia_smi": "0, GPU-4e547c3a-4909-018a-a8f9-55ff6d7ddeea, NVIDIA GeForce RTX 4070 Laptop GPU, 620.73.04\n",
+    "nvidia_smi_status": 0
+  },
+  "models": [
+    {
+      "name": "llama-3.2-1b-instruct-q4_k_m-smoke",
+      "path": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+      "sha256": "6f85a640a97cf2bf5b8e764087b1e83da0fdb51d7c9fab7d0fece9385611df83"
+    }
+  ],
+  "prepared_sha256": "bc4235716c4ebd719275b63f4fd67977f1229482ec7a4e02fe1f18911f330a75",
+  "quality_gate": {
+    "confidence_level": 0.95,
+    "decision_rule": "paired_example_bootstrap_one_sided_percentile",
+    "metric": "mean_nll",
+    "noninferiority_margin": 0.0
+  },
+  "runner_sha256": "951950c9d787f6b7f019f5baa398528b520f9fbe37bbc13f1b8ce1aff468180a",
+  "study_format": 2,
+  "study_sha256": "092b47669e084f2636832444b109ffc0d80b6926ba12cbad6868fc27bf4637f9"
+}

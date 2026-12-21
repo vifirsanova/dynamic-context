@@ -1,0 +1,3 @@
+model,condition,task,examples,tokens,baseline_mean_nll,ablated_mean_nll,delta_mean_nll,baseline_perplexity,ablated_perplexity,baseline_accuracy,ablated_accuracy,baseline_macro_f1,ablated_macro_f1
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B4",perplexity,2,12,3.0806025232468426,5.4509657978095731,2.3703632745627305,21.771516289771078,232.98307182379449,,,,
+"llama-3.2-1b-instruct-q4_k_m-smoke","streaming-B256",perplexity,2,12,3.0806025232468426,3.0806025232468426,0,21.771516289771078,21.771516289771078,,,,

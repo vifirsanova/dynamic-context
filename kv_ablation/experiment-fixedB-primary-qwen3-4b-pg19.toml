@@ -1,0 +1,152 @@
+# Primary fixed-B v1; use only after the Qwen3-4B GPU correctness smoke passes.
+# The 16/36 layer split is an initial CPU/GPU-KV split for the i9 host + 8-GiB RTX 4070.
+# It is a preflight starting point, not proof that the 65,536-token full-cache reference fits.
+[experiment]
+runner = "../build-cuda/bin/kv-ablation"
+output_dir = "../study-results-fixedB-primary-qwen3-4b-pg19"
+context_size = 65536
+prefill_batch = 1
+threads = 8
+gpu_layers = 16
+flash_attention = "auto"
+worker_timeout_seconds = 0
+worker_retries = 1
+monitor_gpu = true
+monitor_gpu_index = 0
+baseline_tolerance = 0.0001
+bootstrap_samples = 100000
+permutation_samples = 0
+bootstrap_seed = 2026
+
+[dataset]
+task = "perplexity"
+format = "jsonl"
+path = "../data/pg19-qwen3-4b-c65536.jsonl"
+max_examples = 0
+expected_clusters = 100
+
+[[models]]
+name = "qwen3-4b-instruct-2507-q4_k_m"
+path = "../models/qwen3-4b-instruct-2507-q4_k_m.gguf"
+url = "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/18727206c51467496bfba014368bd0a30e97f411/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+sha256 = "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+
+# Sliding-window control: no protected prefix; same six-B grid as StreamingLLM.
+[[conditions]]
+name = "sliding-window-B1024"
+study_mode = "fixed_budget_online"
+method_id = "sliding-window"
+policy = "sliding_window"
+protected_prefix = 0
+seed = 42
+kv_capacity_tokens = 1024
+
+[[conditions]]
+name = "sliding-window-B2048"
+study_mode = "fixed_budget_online"
+method_id = "sliding-window"
+policy = "sliding_window"
+protected_prefix = 0
+seed = 42
+kv_capacity_tokens = 2048
+
+[[conditions]]
+name = "sliding-window-B4096"
+study_mode = "fixed_budget_online"
+method_id = "sliding-window"
+policy = "sliding_window"
+protected_prefix = 0
+seed = 42
+kv_capacity_tokens = 4096
+
+[[conditions]]
+name = "sliding-window-B8192"
+study_mode = "fixed_budget_online"
+method_id = "sliding-window"
+policy = "sliding_window"
+protected_prefix = 0
+seed = 42
+kv_capacity_tokens = 8192
+
+[[conditions]]
+name = "sliding-window-B16384"
+study_mode = "fixed_budget_online"
+method_id = "sliding-window"
+policy = "sliding_window"
+protected_prefix = 0
+seed = 42
+kv_capacity_tokens = 16384
+
+[[conditions]]
+name = "sliding-window-B32768"
+study_mode = "fixed_budget_online"
+method_id = "sliding-window"
+policy = "sliding_window"
+protected_prefix = 0
+seed = 42
+kv_capacity_tokens = 32768
+
+# StreamingLLM-style sink + recent window; four initial sink tokens are protected.
+[[conditions]]
+name = "streamingllm-sink4-B1024"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 1024
+
+[[conditions]]
+name = "streamingllm-sink4-B2048"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 2048
+
+[[conditions]]
+name = "streamingllm-sink4-B4096"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 4096
+
+[[conditions]]
+name = "streamingllm-sink4-B8192"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 8192
+
+[[conditions]]
+name = "streamingllm-sink4-B16384"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 16384
+
+[[conditions]]
+name = "streamingllm-sink4-B32768"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 32768
+
+[quality_gate]
+metric = "mean_nll"
+# Frozen operational margin: at most +5% relative PPL, delta_NLL = ln(1.05) = 0.048790164 nats/token.
+# Rationale/limits are in RUNBOOK_RU.md: adjacent Qwen3+PG-19 sink-cache evidence reports +6.3%
+# (95% CI +4.7%..+8.2%) for one model/book; the 5% gate is deliberately below that point estimate.
+# That public implementation is not a peer-reviewed margin study; this is a task-specific tolerance, not a universal constant.
+noninferiority_margin = 0.04879016416943205
+confidence_level = 0.95
+decision_rule = "paired_cluster_bootstrap_bonferroni_one_sided"

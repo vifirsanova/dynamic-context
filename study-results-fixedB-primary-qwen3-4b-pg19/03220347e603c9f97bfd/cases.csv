@@ -1,0 +1,2 @@
+model,condition,id,cluster_id,task,gold,prediction_baseline,prediction_ablated,tokens,gold_nll_baseline,gold_nll_ablated,delta_gold_nll
+"qwen3-4b-instruct-2507-q4_k_m","sliding-window-B1024","pg19-test-ebook-10146::window-0","pg19-test-ebook-10146",perplexity,"","","",16384,39260.65866399034,54206.635087006318,14945.976423015978

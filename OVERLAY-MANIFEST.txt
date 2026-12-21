@@ -1,0 +1,19 @@
+Selective source overlay for existing llama-dynamic-context tree.
+Extract from repository root only after inspecting the archive and backing up target source files.
+Does NOT include build-cuda, models, data, old experiment/campaign TOMLs, results, or .git.
+
+include/llama.h
+src/llama-context.cpp
+src/llama-cparams.h
+src/llama-kv-cache.cpp
+src/llama-kv-cache.h
+src/llama-model.cpp
+kv_ablation/CMakeLists.txt
+kv_ablation/main.cpp
+kv_ablation/policy.hpp
+kv_ablation/study.cpp
+kv_ablation/tests.cpp
+kv_ablation/study-integration.cmake
+kv_ablation/experiment-fixedB-gpu-smoke.toml
+kv_ablation/RUNBOOK_RU.md
+kv_ablation/VALIDATION.md

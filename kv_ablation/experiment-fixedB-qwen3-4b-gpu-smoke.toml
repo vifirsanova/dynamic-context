@@ -1,0 +1,55 @@
+# Qwen3-4B model-backed CUDA correctness smoke only; not a quality experiment.
+# C=8192 is intentionally a short resource-safe context. Primary C=65536 is separate.
+[experiment]
+runner = "../build-cuda/bin/kv-ablation"
+output_dir = "../study-results-fixedB-qwen3-4b-gpu-smoke"
+context_size = 8192
+prefill_batch = 1
+threads = 4
+gpu_layers = 99
+flash_attention = "auto"
+worker_timeout_seconds = 0
+worker_retries = 1
+monitor_gpu = true
+monitor_gpu_index = 0
+baseline_tolerance = 0.0001
+bootstrap_samples = 100
+permutation_samples = 0
+bootstrap_seed = 2026
+
+[dataset]
+task = "perplexity"
+format = "jsonl"
+path = "datasets/demo-qwen3-4b-fixedb-smoke.jsonl"
+max_examples = 2
+
+[[models]]
+name = "qwen3-4b-instruct-2507-q4_k_m-smoke"
+path = "../models/qwen3-4b-instruct-2507-q4_k_m.gguf"
+url = "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/18727206c51467496bfba014368bd0a30e97f411/Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+sha256 = "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+
+[[conditions]]
+name = "streaming-sink4-B1024-smoke"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4-smoke"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 1024
+
+[[conditions]]
+name = "streaming-sink4-B8192-control"
+study_mode = "fixed_budget_online"
+method_id = "streamingllm-sink4-smoke"
+policy = "streamingllm"
+protected_prefix = 4
+seed = 42
+kv_capacity_tokens = 8192
+
+[quality_gate]
+# Smoke-only exact full-capacity control; never use this margin for the PG-19 study.
+metric = "mean_nll"
+noninferiority_margin = 0.0
+confidence_level = 0.95
+decision_rule = "paired_example_bootstrap_one_sided_percentile"

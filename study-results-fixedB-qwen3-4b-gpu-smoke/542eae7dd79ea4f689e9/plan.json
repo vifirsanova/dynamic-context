@@ -1,0 +1,100 @@
+{
+  "baseline_tolerance": 0.0001,
+  "bootstrap_independent_units": 2,
+  "bootstrap_samples": 100,
+  "bootstrap_seed": 2026,
+  "bootstrap_unit": "example_id",
+  "conditions": [
+    {
+      "kv_capacity_tokens": 1024,
+      "method_id": "streamingllm-sink4-smoke",
+      "name": "streaming-sink4-B1024-smoke",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 1024,
+        "layer": -1,
+        "method_id": "streamingllm-sink4-smoke",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    },
+    {
+      "kv_capacity_tokens": 8192,
+      "method_id": "streamingllm-sink4-smoke",
+      "name": "streaming-sink4-B8192-control",
+      "spec": {
+        "component": "kv",
+        "fraction": 0.0,
+        "head": -1,
+        "intervention": "delete",
+        "kv_capacity_tokens": 8192,
+        "layer": -1,
+        "method_id": "streamingllm-sink4-smoke",
+        "policy": "streamingllm",
+        "protected_prefix": 4,
+        "seed": 42,
+        "study_mode": "fixed_budget_online"
+      },
+      "study_mode": "fixed_budget_online"
+    }
+  ],
+  "context_size": 8192,
+  "dataset_format": "jsonl",
+  "dataset_path": "/home/vector/Downloads/kv-research/llama-dynamic-context/kv_ablation/datasets/demo-qwen3-4b-fixedb-smoke.jsonl",
+  "dataset_sha256": "dc3a55a15c202f1492d21f323c6fb06b6e590d3f1243e348d62500ac31a1c85e",
+  "examples": [
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "qwen3-smoke-1",
+      "id": "qwen3-smoke-1"
+    },
+    {
+      "candidate_order": [
+        "__continuation__"
+      ],
+      "cluster_id": "qwen3-smoke-2",
+      "id": "qwen3-smoke-2"
+    }
+  ],
+  "flash_attention_requested": "auto",
+  "gpu_layers_requested": 99,
+  "gpu_measurement_scope": "sampled global device memory per branch; not process-specific",
+  "model_order": [
+    {
+      "name": "qwen3-4b-instruct-2507-q4_k_m-smoke",
+      "path": "/home/vector/Downloads/kv-research/llama-dynamic-context/models/qwen3-4b-instruct-2507-q4_k_m.gguf",
+      "sha256": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+    }
+  ],
+  "monitor_gpu": true,
+  "permutation_samples": 0,
+  "prefill_batch": 1,
+  "prepared_path": "/home/vector/Downloads/kv-research/llama-dynamic-context/kv_ablation/datasets/demo-qwen3-4b-fixedb-smoke.jsonl",
+  "prepared_sha256": "dc3a55a15c202f1492d21f323c6fb06b6e590d3f1243e348d62500ac31a1c85e",
+  "process_memory_scope": "runner-worker peak RSS per reset request via /proc/PID/clear_refs and VmHWM; study-process peak recorded separately",
+  "quality_gate": {
+    "bootstrap_samples": 100,
+    "confidence_bound": "one_sided_upper_percentile_of_paired_example_bootstrap",
+    "confidence_level": 0.95,
+    "decision_rule": "paired_example_bootstrap_one_sided_percentile",
+    "effect_direction": "treatment_minus_full_cache",
+    "family_tests": 2,
+    "harm_transform": "identity",
+    "independent_units": 2,
+    "metric": "mean_nll",
+    "multiplicity_scope": "none",
+    "noninferiority_margin": 0.0,
+    "per_test_confidence_level": 0.95,
+    "resampling_unit": "example_id"
+  },
+  "task": "perplexity",
+  "threads": 4
+}

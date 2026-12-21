@@ -47,6 +47,11 @@ llama_context::llama_context(
     cparams.warmup           = false;
 
     cparams.n_ctx            = params.n_ctx           == 0    ? hparams.n_ctx_train           : params.n_ctx;
+    cparams.n_ctx_kv         = params.n_ctx_kv        == 0    ? cparams.n_ctx                  : params.n_ctx_kv;
+    if (cparams.n_ctx_kv > cparams.n_ctx) {
+        LLAMA_LOG_ERROR("%s: n_ctx_kv (%u) must not exceed logical n_ctx (%u)\n", __func__, cparams.n_ctx_kv, cparams.n_ctx);
+        throw std::runtime_error("physical KV capacity exceeds logical context size");
+    }
     cparams.rope_freq_base   = params.rope_freq_base  == 0.0f ? hparams.rope_freq_base_train  : params.rope_freq_base;
     cparams.rope_freq_scale  = params.rope_freq_scale == 0.0f ? hparams.rope_freq_scale_train : params.rope_freq_scale;
 
@@ -2272,6 +2277,7 @@ void llama_context::opt_epoch(
 llama_context_params llama_context_default_params() {
     llama_context_params result = {
         /*.n_ctx                       =*/ 512,
+        /*.n_ctx_kv                    =*/ 0,
         /*.n_batch                     =*/ 2048,
         /*.n_ubatch                    =*/ 512,
         /*.n_seq_max                   =*/ 1,
@@ -2534,6 +2540,20 @@ bool llama_kv_zero_selected(llama_context * ctx, llama_seq_id seq_id,
         LLAMA_LOG_ERROR("KV zero ablation failed: %s\n", e.what());
         return false;
     }
+}
+
+bool llama_kv_cache_get_info(const llama_context * ctx, llama_kv_cache_info * info) {
+    if (!ctx || !info) return false;
+    *info = {};
+    auto * kv = dynamic_cast<const llama_kv_cache *>(ctx->get_memory());
+    if (!kv) return false;
+    info->capacity_cells = uint64_t(kv->get_size()) * kv->get_n_stream();
+    info->live_cells = kv->get_non_empty_cell_count();
+    info->n_streams = kv->get_n_stream();
+    info->allocated_bytes = kv->get_allocated_size();
+    info->device_allocated_bytes = kv->get_device_allocated_size();
+    info->host_allocated_bytes = info->allocated_bytes - info->device_allocated_bytes;
+    return true;
 }
 
 void llama_memory_clear(llama_memory_t mem, bool data) {
